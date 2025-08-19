@@ -8,7 +8,7 @@ import Issues from "./pages/Issues";
 import ReportIssue from "./pages/ReportIssue";
 import Analytics from "./pages/Analytics";
 import NotFound from "./pages/NotFound";
-
+import Chatbot from "./pages/chatbot";
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -22,6 +22,7 @@ const App = () => (
           <Route path="/issues" element={<Issues />} />
           <Route path="/report" element={<ReportIssue />} />
           <Route path="/analytics" element={<Analytics />} />
+          <Route path="/chatbot" element={<Chatbot />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
